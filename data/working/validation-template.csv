@@ -1,4 +1,4 @@
-test_id	test_case	expected	observed	pass_fail	evidence
-T01	Normal input				
-T02	Missing or empty input				
-T03	Constraint violation				
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records validated successfully,24 records validated successfully,PASS,evidence/T01-normal-input.png
+T02,Missing or empty input,Empty input rejected,Empty input rejected,PASS,evidence/T02-empty-input.png
+T03,Constraint violation,Negative duration rejected,Negative duration rejected,PASS,evidence/T03-constraint-violation.png
