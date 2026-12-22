@@ -37,6 +37,7 @@ Swynex-assignment-1/
 ├── evidence/
 
 │   └── T01.png
+    └── release-protection.png
 
 ├── scripts/
 
@@ -160,13 +161,10 @@ This demonstrates release protection locally; it is not GitHub branch protection
 
 
 
-\## 6. Evidence
+## 6. Evidence
 
-
-
-\- `evidence/T01.png`: Combined terminal evidence for validation tests T01, T02, and T03.
-
-\- Release protection evidence can be added separately if captured.
+- `evidence/T01.png`: Combined terminal evidence for validation tests T01, T02, and T03.
+- `evidence/release-protection.png`: Evidence showing an unauthorized update rejected by the pre-receive hook.
 
 
 
